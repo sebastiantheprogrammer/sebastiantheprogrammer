@@ -30,7 +30,7 @@ I build websites for small businesses and apps for my classmates. A lot of my pr
   </tr>
 </table>
 
-## My stack
+## Technologies I Build With
 
 <p align="center">
   <img width="36" height="36" alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
