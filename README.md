@@ -54,7 +54,7 @@ I build websites for small businesses and apps for my classmates. A lot of my pr
   <img width="36" height="36" alt="Vercel" title="Vercel" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg">
 </p>
 
-## On my desk
+## What I'm Working On
 
 I’m designing **WriterDrip**, a way to queue drafts in ChatGPT and send them to Google Docs on a schedule. I’m exploring how an MCP server could handle the timing while ChatGPT handles the Drive connection.
 
