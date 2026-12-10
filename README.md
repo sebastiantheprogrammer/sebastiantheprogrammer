@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" alt="Sebastian Ingram" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0B1535,55:1749A4,100:087E98&amp;height=165&amp;text=Sebastian%20Ingram&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=53">
+  <img width="100%" alt="Sebastian Ingram" src="./assets/topography.svg">
   <p><strong>Full-stack developer &nbsp; · &nbsp; Founder of <a href="https://ozonedesigns.co">OzoneDesigns</a> &nbsp; · &nbsp; Queens, NYC</strong></p>
 </div>
 
