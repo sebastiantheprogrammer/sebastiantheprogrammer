@@ -1,31 +1,61 @@
 <div align="center">
-  <!-- Banner powered by Capsule Render. The heading below stays readable if the image is unavailable. -->
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;height=125&amp;gradient&amp;color=0:10223D,55:174B78,100:158C99" />
-
-  <h1>Sebastian Ingram</h1>
-  <p><strong>Full-stack builder · Founder of OzoneDesigns · Queens, NYC</strong></p>
-
-  <!-- Link buttons powered by Shields.io. -->
-  <a href="https://ozonedesigns.co"><img alt="OzoneDesigns website" src="https://img.shields.io/badge/OzoneDesigns-145A73?style=for-the-badge" /></a>
-  <a href="https://github.com/sebastiantheprogrammer?tab=repositories"><img alt="Browse my GitHub repositories" src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <img width="100%" alt="Sebastian Ingram" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0B1535,55:1749A4,100:087E98&amp;height=165&amp;text=Sebastian%20Ingram&amp;fontSize=52&amp;fontColor=FFFFFF&amp;fontAlignY=53">
+  <p><strong>Full-stack developer &nbsp; · &nbsp; Founder of <a href="https://ozonedesigns.co">OzoneDesigns</a> &nbsp; · &nbsp; Queens, NYC</strong></p>
 </div>
 
-I build websites for small businesses through OzoneDesigns. On my own, I build tools for school, online stores, and writing workflows. Long term, I want to bring what I learn about software into biotechnology.
+I build websites for small businesses and apps for my classmates. A lot of my projects start with something I run into at school, like figuring out which class comes next or getting lunch orders to the kitchen on time.
 
 ## Selected work
 
-| Project | What I built |
-| --- | --- |
-| [OzoneDesigns](https://ozonedesigns.co) | A Queens-based web design agency that builds websites and ordering tools for small businesses. |
-| [ScheduleSnap](https://github.com/sebastiantheprogrammer/ScheduleSnapShowcase) | A web app that helps students see what class is next and how much time is left in the current period. |
-| **CrusaderKitchen** | A cafeteria ordering system with online checkout, an order dashboard, and printable meal labels. |
-| **Finance Club** | A stock market simulator that pairs short lessons with practice investing using virtual money. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://ozonedesigns.co">OzoneDesigns ↗</a></h3>
+      <p>I run a web design agency in Queens. We build sites where customers can browse a menu, place an order or book a service.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/sebastiantheprogrammer/ScheduleSnapShowcase">ScheduleSnap ↗</a></h3>
+      <p>Students snap a photo of their paper schedule and get a dashboard that shows the next class and time left in the current period.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CrusaderKitchen</h3>
+      <p>Students choose meals and pay online. The kitchen gets an order dashboard and a printable label for each meal.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Finance Club</h3>
+      <p>I started a finance club at school and built a stock market game where members earn virtual cash by completing investing lessons.</p>
+    </td>
+  </tr>
+</table>
 
-## What I’m working on
+## My stack
 
-**WriterDrip** is my writing workflow project. I’m exploring how to send a draft from ChatGPT to Google Docs using the existing Drive connection, with an MCP server handling the writing queue and pacing.
+<p align="center">
+  <img width="36" height="36" alt="TypeScript" title="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="React" title="React" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="Next.js" title="Next.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="Node.js" title="Node.js" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="PostgreSQL" title="PostgreSQL" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="Firebase" title="Firebase" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="Git" title="Git" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="ViteJS" title="ViteJS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg">
+  &nbsp;
+  <img width="36" height="36" alt="Vercel" title="Vercel" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg">
+</p>
 
-## Tools I build with
+## On my desk
 
-<!-- Technology icons powered by Skill Icons. -->
-<img alt="TypeScript, React, Next.js, Tailwind CSS, Node.js, PostgreSQL, Git, and Vercel" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,nodejs,postgres,git,vercel&amp;perline=4" />
+I’m designing **WriterDrip**, a way to queue drafts in ChatGPT and send them to Google Docs on a schedule. I’m exploring how an MCP server could handle the timing while ChatGPT handles the Drive connection.
+
+Long term, I want to bring my software experience into biotechnology.
